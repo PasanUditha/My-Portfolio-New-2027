@@ -16,22 +16,21 @@ jobs:
 
     steps:
 
-      # 1. Validate Docker Compose configuration
-      #- name: Validate Docker Compose
-      # run: |
-      #    docker compose config -q
+      # Step 1: Download the latest repository code
+      - name: Checkout source code
+        uses: actions/checkout@v7
 
-      # 2. Build Docker image
+      # Step 2: Build Docker image
       - name: Build Docker image
         run: |
           docker compose build
 
-      # 3. Deploy application
+      # Step 3: Deploy application
       - name: Deploy application
         run: |
           docker compose up -d --remove-orphans
 
-      # 7. Verify deployment
+      # Step 4: Verify deployment
       - name: Application health check
         run: |
           for i in {1..15}; do
