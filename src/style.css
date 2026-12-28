@@ -48,3 +48,14 @@ footer{padding:2rem}
 .menu{display:none}
 @media(max-width:800px){header{grid-template-columns:1fr}.menu{display:block}.links{display:none}.links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;padding:1rem 6%;background:var(--bg);border-bottom:1px solid var(--line)}.job button{grid-template-columns:1fr auto}.job time{grid-column:1/-1}.job p{padding-left:0}nav{gap:.6rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Full-body photo down the left side */
+.figure{display:block;height:min(70vh,34rem);width:auto;max-width:90%;object-fit:contain;margin:1.5rem auto 0;filter:drop-shadow(0 0 1px #9db8e0) drop-shadow(0 0 24px #5b86c480)}
+@media(min-width:1100px){
+  .figure{position:fixed;left:1vw;bottom:0;margin:0;height:calc(100vh - 5rem);max-height:none;max-width:24vw;object-position:left bottom;pointer-events:none}
+  main{max-width:none;margin:0 0 0 26vw;padding:0 4vw 0 0}
+  header{grid-template-columns:1fr;align-content:center}
+  header h1{font-size:clamp(2.8rem,5vw,5rem)}
+  .motion{bottom:1rem}
+}
+@media(min-width:1400px){header{grid-template-columns:1.2fr 1fr}}

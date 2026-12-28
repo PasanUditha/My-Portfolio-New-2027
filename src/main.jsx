@@ -33,6 +33,7 @@ function App() {
         </div>
         <button className="chip" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? 'Light' : 'Dark'} mode</button>
       </nav>
+      <img className="figure" src="./pasan.webp" alt="Pasan Karunasekara in a black suit" />
       <main id="top">
         <header>
           <div>
