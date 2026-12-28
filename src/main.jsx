@@ -26,7 +26,7 @@ function App() {
         <source src="./background.mp4" type="video/mp4" />
       </video>
       <nav>
-        <a href="#top" className="logo">Pasan K.</a>
+        <a href="#top" className="logo">Pasan Karunasekara</a>
         <button className="chip menu" aria-expanded={menu} onClick={() => setMenu(!menu)}>Menu</button>
         <div className={menu ? 'links open' : 'links'} onClick={() => setMenu(false)}>
           {sections.map(s => <a key={s} href={'#' + s}>{s[0].toUpperCase() + s.slice(1)}</a>)}
