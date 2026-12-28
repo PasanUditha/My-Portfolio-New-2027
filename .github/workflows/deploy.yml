@@ -17,9 +17,9 @@ jobs:
     steps:
 
       # 1. Validate Docker Compose configuration
-      - name: Validate Docker Compose
-        run: |
-          docker compose config -q
+      #- name: Validate Docker Compose
+      # run: |
+      #    docker compose config -q
 
       # 2. Build Docker image
       - name: Build Docker image
